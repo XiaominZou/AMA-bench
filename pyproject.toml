@@ -1,0 +1,13 @@
+[project]
+name = "ama-bench-openclaw"
+version = "0.1.0"
+description = "Independent AMA-Bench-style harness for OpenClaw memory systems."
+requires-python = ">=3.10"
+dependencies = [
+  "PyYAML>=6.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+

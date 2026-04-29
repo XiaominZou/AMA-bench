@@ -1,0 +1,7 @@
+1.png
+2.png
+ocr_image.py
+.ruff_cache/
+__pycache__/
+*.py[cod]
+AMA-Bench-main/

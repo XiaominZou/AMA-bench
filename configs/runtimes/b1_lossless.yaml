@@ -1,0 +1,11 @@
+system_id: B1
+method: openclaw_lossless_claw
+sandbox_root: E:\vibecoding\benchmark\sandbox\B1-lossless
+launch_script: E:\vibecoding\benchmark\sandbox\B1-lossless\launch-openclaw.ps1
+mode: openclaw
+state_subdir: state
+workspace_subdir: workspace
+config_path: E:\vibecoding\benchmark\sandbox\B1-lossless\config\openclaw.json5
+extra_env:
+  LCM_DATABASE_PATH: "{state_dir}\\lcm.db"
+

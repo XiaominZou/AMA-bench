@@ -1,0 +1,9 @@
+system_id: B0
+method: openclaw_native
+sandbox_root: E:\vibecoding\benchmark\sandbox\B0-native
+launch_script: E:\vibecoding\benchmark\sandbox\B0-native\launch-openclaw.ps1
+mode: openclaw
+state_subdir: state
+workspace_subdir: workspace
+config_path: E:\vibecoding\benchmark\sandbox\B0-native\config\openclaw.json5
+
