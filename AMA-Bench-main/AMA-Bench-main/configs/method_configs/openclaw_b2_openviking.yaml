@@ -1,0 +1,6 @@
+system_id: B2
+mode: b2_wrapper
+sandbox_root: E:\vibecoding\benchmark\sandbox\B2-openviking
+invoke_script: E:\vibecoding\benchmark\sandbox\B2-openviking\invoke-agent-turn.ps1
+config_path: E:\vibecoding\benchmark\sandbox\B2-openviking\config\openclaw.json5
+run_root: E:\vibecoding\ama-bench\AMA-Bench-main\AMA-Bench-main\runtime_runs

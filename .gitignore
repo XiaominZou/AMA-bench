@@ -4,4 +4,8 @@ ocr_image.py
 .ruff_cache/
 __pycache__/
 *.py[cod]
-AMA-Bench-main/
+node_modules/
+runtime_runs/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

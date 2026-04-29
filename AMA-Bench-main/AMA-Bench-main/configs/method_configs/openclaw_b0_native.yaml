@@ -1,0 +1,7 @@
+system_id: B0
+mode: openclaw
+sandbox_root: E:\vibecoding\benchmark\sandbox\B0-native
+launch_script: E:\vibecoding\benchmark\sandbox\B0-native\launch-openclaw.ps1
+config_path: E:\vibecoding\benchmark\sandbox\B0-native\config\openclaw.json5
+run_root: E:\vibecoding\ama-bench\AMA-Bench-main\AMA-Bench-main\runtime_runs
+

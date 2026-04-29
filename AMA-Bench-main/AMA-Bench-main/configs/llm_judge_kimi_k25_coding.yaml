@@ -1,0 +1,7 @@
+provider: "volcengine"
+model: "kimi-k2.5"
+base_url: "https://ark.cn-beijing.volces.com/api/coding/v3"
+api_key_env: "VOLCANO_ENGINE_API_KEY"
+max_tokens: 1024
+temperature: 0.0
+
